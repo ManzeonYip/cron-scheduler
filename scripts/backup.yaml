@@ -1,0 +1,9 @@
+name: "数据备份"
+description: "每日数据备份任务"
+command: "bash scripts/backup.sh"
+schedule:
+  type: "interval"
+  minutes: 60
+enabled: true
+timeout: 3600
+retry: 2

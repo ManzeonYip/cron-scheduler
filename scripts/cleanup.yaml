@@ -1,0 +1,9 @@
+name: "清理临时文件"
+description: "每周一凌晨3点清理临时文件"
+command: "rm -rf /tmp/*.log"
+schedule:
+  type: "cron"
+  cron: "0 3 * * 1"
+enabled: true
+timeout: 300
+retry: 0

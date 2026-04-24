@@ -1,0 +1,6 @@
+# 调度器配置文件
+scripts_dir: "scripts"
+logs_dir: "logs"
+poll_interval: 60       # 每60秒检查一次脚本目录变化
+log_level: "INFO"
+max_concurrent: 5       # 最大同时执行的任务数
